@@ -1,0 +1,27 @@
+game_logs/*
+*tmp.txt
+*tmp.log
+.codex
+.codex/
+submission_pvs_21861900_33702200/
+submission_pvs_21861900_33702200.zip
+
+__MACOSX/
+.DS_Store
+
+__pycache__/
+*.pyc
+.venv
+
+*.aux
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+.xml
+
+# IDEs
+.vscode/
